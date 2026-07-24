@@ -51,6 +51,7 @@
 - [`./posts/AutonomousLogHouseConstructionSystem.md`](./posts/AutonomousLogHouseConstructionSystem.md)
 - [`./posts/smart_grass_article.md`](./posts/smart_grass_article.md) says how to produce grass which grows to 2 inches. **Notice**: [was produced through *Google AI Mode*](https://share.google/aimode/AQrR4bguWPkS27bqB), so [careful how you use this](./posts/ConsumerWarnings/Warning_AI_is_not_good_for_humans_to_use.md).
 - [`./posts/gas_prices_solutions.md`](./posts/gas_prices_solutions.md) is **for gas prices to reduce, one solution is to just commute to your job & to stores. if all did this, traffic (plus gas prices) would reduce. solution 2: you can purchase 100L backpacks for $20, plus cargo bicycles or scooters for around $200, suitable to go to the store with no gas**
+- [`./posts/howto_use_synthetic_neural_tissue_to_produce_source_codes.md`](./posts/howto_use_synthetic_neural_tissue_to_produce_source_codes.md) discusses how to pose questions to computer assistances (such as *Google AI Mode*) to produce source codes.
 - [`./posts/ConsumerWarnings/`](./posts/ConsumerWarnings/) is for negative ("wish had known this sooner": what not to do, where not to go, what not to purchase) posts.
 - <https://github.com/SwuduSusuwu/SusuPosts.git> is a work-in-progress which is supposed to mirror all posts, which starts with the oldest posts (so for now this does not include new posts, which <https://github.com/SwuduSusuwu/SusuLib/tree/preview/posts/> does).
 
