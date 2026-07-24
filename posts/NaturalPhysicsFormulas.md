@@ -63,7 +63,7 @@ Notice: the *block quote* which follows was produced from the *artificial intell
 > - **3D CCD (Cyclic Coordinate Descent)**:
 >   An iterative method that aligns each joint toward the target in sequence:
 >   $$\Delta \theta_i = \text{arctan2}(\|\mathbf{v}_i \times \mathbf{d}_i\|, \mathbf{v}_i \cdot \mathbf{d}_i)$$
->   Where $\mathbf{v}_i \) = bone direction, \( \mathbf{d}_i$ = vector to target.
+>   Where $\mathbf{v}_i$ = bone direction, $\mathbf{d}_i$ = vector to target.
 >
 > ##### **Jacobian-Based IK (for complex chains)**:
 > $$\dot{\theta} = J^\dagger \cdot \mathbf{v}_{error}$$
