@@ -28,11 +28,11 @@ solution 2: you can purchase 100**L** backpacks for $20, plus cargo bicycles/sco
 
 *Amazon* also has numerous gas-powered mopeds [such as this 150**CC** moped advertised as 45**mph** (which one review says goes up to 55**mph** if the load is small) for $700, which includes mirrors&turn signals](https://www.amazon.com/HHH-150cc-Street-Aluminum-Wheels/), but mopeds weigh a lot more (hurt more if you fall) plus cost a lot more, plus require you to purchase gas (although versus a car, the gas use is low).
 
-do not go faster than electric wheelchairs if you go on sidewalks with pedestrians.
-
-always use [motorcross pads](https://www.amazon.com/s?k=motorcross+pads) on vulnerable portions of you when you are on the road, as much as you would use on powered bicycles/motorcycles which go however fast your scooter goes.
-
-ensure to follow all of your jurisdiction's road rules for mopeds if you go on the roads; most jurisdictions reuse the rules for mopeds, for scooters.
+Riders should know:
+* do not go faster than electric wheelchairs if you go on sidewalks with pedestrians.
+* always use [motorcross pads](https://www.amazon.com/s?k=motorcross+pads) on vulnerable portions of you when you are on the road, as much as you would use on powered bicycles/motorcycles which go however fast your scooter goes.
+* for all small powered mountables (such as scooters or small electric motorcycles): you could damage soft wheels (plus cause loss of control) if you accelerate (or decelarate) on sharp cracked pavement, so do not traverse roads without enough smooth stretches for you to use the throttle (also, to use the stop lever) on
+* ensure to follow all of your jurisdiction's road rules for mopeds if you go on the roads; most jurisdictions reuse the rules for mopeds, for scooters.
 
 # Synopsis
 [./posts/Global_warming,_what_to_do.md](Global_warming,_what_to_do.md) discusses non-price-related problems which this also give solutions to
